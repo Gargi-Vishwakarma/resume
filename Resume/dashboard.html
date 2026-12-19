@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1.0"
+		/>
+		<title>Projects Dashboard</title>
+		<style>
+			* {
+				box-sizing: border-box;
+				margin: 0;
+				padding: 0;
+				font-family:
+					"Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+			}
+			body {
+				background: #f0f4f8;
+				height: 100vh;
+				overflow: hidden;
+			}
+			.dashboard-wrap {
+				display: flex;
+				height: 100vh;
+				width: 100%;
+			}
+
+			/* Left Sidebar */
+			.sidebar {
+				width: 260px;
+				min-width: 260px;
+				background: #0f172a;
+				color: #ffffff;
+				padding: 28px 16px;
+				display: flex;
+				flex-direction: column;
+				justify-content: space-between;
+			}
+			.brand {
+				font-size: 20px;
+				font-weight: 700;
+				padding: 0 12px 18px 12px;
+				border-bottom: 1px solid #1e293b;
+				border-left: 5px solid #3b82f6;
+				margin-bottom: 18px;
+			}
+			.menu {
+				display: flex;
+				flex-direction: column;
+				gap: 8px;
+			}
+			.menu button {
+				background: transparent;
+				border: none;
+				color: #cbd5e1;
+				text-align: left;
+				padding: 12px 16px;
+				border-radius: 8px;
+				font-size: 15px;
+				font-weight: 600;
+				cursor: pointer;
+			}
+			.menu button:hover {
+				background: #1e293b;
+				color: #ffffff;
+			}
+			.menu button.active {
+				background: #2563eb;
+				color: #ffffff;
+			}
+			.back-home {
+				display: block;
+				text-align: center;
+				padding: 12px;
+				background: #334155;
+				color: #ffffff;
+				text-decoration: none;
+				border-radius: 8px;
+				font-size: 14px;
+				font-weight: 600;
+			}
+
+			/* Right Main Area */
+			.main-area {
+				flex: 1;
+				padding: 30px;
+				overflow-y: auto;
+			}
+			.top-header {
+				background: #ffffff;
+				padding: 20px 28px;
+				border-radius: 12px;
+				box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+				border-left: 6px solid #2563eb;
+				margin-bottom: 24px;
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+			}
+			.detail-box {
+				background: #ffffff;
+				padding: 28px;
+				border-radius: 14px;
+				box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+				border: 1px solid #e2e8f0;
+			}
+			.ss-box {
+				background: #f8fafc;
+				border: 2px dashed #94a3b8;
+				border-radius: 12px;
+				padding: 20px;
+				text-align: center;
+				margin: 20px 0;
+			}
+			.ss-box img {
+				max-width: 100%;
+				max-height: 360px;
+				border-radius: 8px;
+				margin-top: 10px;
+			}
+			.file-list {
+				background: #f8fafc;
+				padding: 16px 20px;
+				border-radius: 10px;
+				border: 1px solid #e2e8f0;
+				margin-top: 16px;
+			}
+			.file-list li {
+				margin-left: 20px;
+				margin-bottom: 6px;
+				font-size: 14px;
+				color: #334155;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="dashboard-wrap">
+			<!-- Sidebar Menu -->
+			<div class="sidebar">
+				<div>
+					<div class="brand">Projects Dashboard</div>
+					<div class="menu">
+						<!-- Button click karne par showProject() function chalega -->
+						<button
+							id="btnCalc"
+							class="active"
+							onclick="showProject('calc')"
+						>
+							1. Calculator Project
+						</button>
+						<button
+							id="btnMark"
+							onclick="showProject('mark')"
+						>
+							2. Marksheet Project
+						</button>
+						<button
+							id="btnIntern"
+							onclick="showProject('intern')"
+						>
+							3. InternHub Portal
+						</button>
+						<button
+							onclick="
+								window.location.href =
+									'resume.html'
+							"
+						>
+							📄 Open Full Resume
+						</button>
+					</div>
+				</div>
+				<a href="index.html" class="back-home"
+					>← Back to Landing Page</a
+				>
+			</div>
+
+			<!-- Right Side Content -->
+			<div class="main-area">
+				<div class="top-header">
+					<h2 id="headerTitle">
+						Project 1: Standard Web Calculator
+					</h2>
+					<span
+						style="
+							background: #dbeafe;
+							color: #1e40af;
+							padding: 6px 14px;
+							border-radius: 20px;
+							font-size: 13px;
+							font-weight: 700;
+						"
+						>Portfolio</span
+					>
+				</div>
+
+				<!-- Box 1: Calculator (Shuru mein ye visible rahega) -->
+				<div id="boxCalc" class="detail-box">
+					<h3>About Calculator Project</h3>
+					<p style="margin-top: 8px; color: #475569">
+						This calculator performs basic math
+						operations like addition, subtraction,
+						multiplication, and division using HTML,
+						CSS, and JavaScript.
+					</p>
+
+					<div class="ss-box">
+						<!-- <p>
+							<strong
+								>Calculator Screenshot:</strong
+							>
+							(Folder mein
+							<code>calculator-ss.png</code> naam se
+							image save karein)
+						</p> -->
+						<img
+							src="calculator.png"
+							alt="Calculator Screenshot"
+						/>
+					</div>
+
+					<div class="file-list">
+						<h4>Files Used in this Project:</h4>
+						<ul>
+							<li>
+								<code>calculator.html</code> —
+								Buttons aur screen layout
+							</li>
+							<li>
+								<code>calculator.css</code> —
+								Grid design aur button colors
+							</li>
+							<li>
+								<code>JavaScript</code> — Button
+								click events aur calculation
+								logic
+							</li>
+						</ul>
+					</div>
+				</div>
+
+				<!-- Box 2: Marksheet (Shuru mein display: none se chupa rahega) -->
+				<div
+					id="boxMark"
+					class="detail-box"
+					style="display: none"
+				>
+					<h3>About Marksheet Project</h3>
+					<p style="margin-top: 8px; color: #475569">
+						This project takes student subject marks as
+						input and automatically calculates total
+						marks, percentage, grade, and pass/fail
+						result.
+					</p>
+
+					<div class="ss-box">
+						<!-- <p>
+							<strong>Marksheet Screenshot:</strong>
+							(Folder mein
+							<code>marksheet-ss.png</code> naam se
+							image save karein)
+						</p> -->
+						<img
+							src="marksheet.png"
+							alt="Marksheet Screenshot"
+						/>
+					</div>
+
+					<div class="file-list">
+						<h4>Files Used in this Project:</h4>
+						<ul>
+							<li>
+								<code>marksheet.html</code> —
+								Student marks form aur result
+								table
+							</li>
+							<li>
+								<code>marksheet.css</code> —
+								Clean table border design
+							</li>
+							<li>
+								<code>JavaScript</code> — Total,
+								percentage aur if-else grade
+								calculation
+							</li>
+						</ul>
+					</div>
+				</div>
+
+				<!-- Box 3: InternHub (Shuru mein display: none se chupa rahega) -->
+				<div
+					id="boxIntern"
+					class="detail-box"
+					style="display: none"
+				>
+					<h3>About InternHub Portal</h3>
+					<p style="margin-top: 8px; color: #475569">
+						A complete internship website with User
+						Registration, Login, Search bar, View
+						Details, Apply Form, and Admin Applicants
+						List using LocalStorage.
+					</p>
+
+					<div class="ss-box">
+						<!-- <p>
+							<strong>InternHub Screenshot:</strong>
+							(Folder mein
+							<code>internhub-ss.png</code> naam se
+							image save karein)
+						</p> -->
+						<img
+							src="internships.png"
+							alt="InternHub Screenshot"
+						/>
+					</div>
+
+					<div class="file-list">
+						<h4>Files Used in this Project:</h4>
+						<ul>
+							<li>
+								<code
+									>home.html &amp;
+									viewdetail.html</code
+								>
+								— Internship cards, search
+								filter, aur full details
+							</li>
+							<li>
+								<code
+									>registration.html &amp;
+									login.html</code
+								>
+								— User account creation aur
+								login check
+							</li>
+							<li>
+								<code
+									>apply.html &amp;
+									applicants.html</code
+								>
+								— Application form aur admin ke
+								liye applicants list
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<script>
+			// Sidebar ke buttons par click karne par alag-alag project dikhane ka simple function
+			function showProject(projectName) {
+				// Pehle teeno project boxes ko chupa (hide) denge
+				document.getElementById("boxCalc").style.display =
+					"none";
+				document.getElementById("boxMark").style.display =
+					"none";
+				document.getElementById("boxIntern").style.display =
+					"none";
+
+				// Teeno buttons ka blue active color hata denge
+				document
+					.getElementById("btnCalc")
+					.classList.remove("active");
+				document
+					.getElementById("btnMark")
+					.classList.remove("active");
+				document
+					.getElementById("btnIntern")
+					.classList.remove("active");
+
+				// Ab jo button dabaya gaya hai, sirf uska box aur title show karenge
+				if (projectName === "calc") {
+					document.getElementById("boxCalc").style.display =
+						"block";
+					document
+						.getElementById("btnCalc")
+						.classList.add("active");
+					document.getElementById("headerTitle").innerText =
+						"Project 1: Standard Web Calculator";
+				} else if (projectName === "mark") {
+					document.getElementById("boxMark").style.display =
+						"block";
+					document
+						.getElementById("btnMark")
+						.classList.add("active");
+					document.getElementById("headerTitle").innerText =
+						"Project 2: Digital Marksheet Generator";
+				} else if (projectName === "intern") {
+					document.getElementById(
+						"boxIntern",
+					).style.display = "block";
+					document
+						.getElementById("btnIntern")
+						.classList.add("active");
+					document.getElementById("headerTitle").innerText =
+						"Project 3: InternHub Portal";
+				}
+			}
+		</script>
+	</body>
+</html>

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1.0"
+		/>
+		<title>Project Screenshots &amp; Files</title>
+		<link rel="stylesheet" href="style.css" />
+		<style>
+			.gallery-img {
+				width: 100%;
+				max-height: 380px;
+				object-fit: contain;
+				background: #f8fafc;
+				border: 1px solid #e2e8f0;
+				border-radius: 10px;
+				margin: 16px 0;
+				padding: 10px;
+			}
+			.feature-list {
+				margin-left: 20px;
+				color: #334e68;
+				font-size: 15px;
+			}
+			.feature-list li {
+				margin-bottom: 6px;
+			}
+		</style>
+	</head>
+	<body>
+		<nav class="navbar">
+			<a href="index.html" class="brand">My Portfolio</a>
+			<div class="nav-links">
+				<a href="index.html">Landing Page</a>
+				<a href="dashboard.html">Projects Dashboard</a>
+				<a href="project-details.html" class="active">Project Details</a>
+				<a href="resume.html" class="btn-primary">View Resume</a>
+			</div>
+		</nav>
+
+		<div class="container">
+			<!-- Project 1 -->
+			<div class="card" id="calculator">
+				<h2 class="section-title">
+					1. Standard Web Calculator
+				</h2>
+				<img
+					src="calculator-ss.png"
+					alt="Calculator Screenshot"
+					class="gallery-img"
+				/>
+				<ul class="feature-list">
+					<li>
+						<strong>Features:</strong> Addition,
+						subtraction, multiplication, division, and
+						clear button.
+					</li>
+					<li>
+						<strong>Technologies:</strong> HTML, CSS,
+						JavaScript.
+					</li>
+				</ul>
+			</div>
+
+			<!-- Project 2 -->
+			<div class="card" id="marksheet">
+				<h2 class="section-title">
+					2. Digital Marksheet Generator
+				</h2>
+				<img
+					src="marksheet-ss.png"
+					alt="Marksheet Screenshot"
+					class="gallery-img"
+				/>
+				<ul class="feature-list">
+					<li>
+						<strong>Features:</strong> Subject marks
+						entry, total marks, percentage, grade, and
+						pass/fail status.
+					</li>
+					<li>
+						<strong>Technologies:</strong> HTML, CSS,
+						JavaScript (if-else logic).
+					</li>
+				</ul>
+			</div>
+
+			<!-- Project 3 -->
+			<div class="card" id="internhub">
+				<h2 class="section-title">3. InternHub Portal</h2>
+				<img
+					src="internhub-ss.png"
+					alt="InternHub Screenshot"
+					class="gallery-img"
+				/>
+				<ul class="feature-list">
+					<li>
+						<strong>Features:</strong> User Registration
+						&amp; Login, Internship Search, View
+						Details, Apply Form, and Admin Applicants
+						List.
+					</li>
+					<li>
+						<strong>Technologies:</strong> HTML, CSS,
+						JavaScript (`array`, `map`, `filter`),
+						LocalStorage.
+					</li>
+				</ul>
+			</div>
+		</div>
+	</body>
+</html>

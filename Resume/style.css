@@ -1,0 +1,156 @@
+/* Sabhi elements ke default margin aur padding hatane ke liye */
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Poore page ka background color aur text color */
+body {
+	background: linear-gradient(135deg, #f0f4f8 0%, #d9e2ec 100%);
+	color: #102a43;
+	min-height: 100vh;
+	line-height: 1.6;
+}
+
+/* Upar ka Navigation Bar */
+.navbar {
+	background: #ffffff;
+	padding: 16px 40px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.brand {
+	font-size: 22px;
+	font-weight: 700;
+	color: #102a43;
+	border-left: 5px solid #2563eb;
+	padding-left: 12px;
+	text-decoration: none;
+}
+
+.nav-links {
+	display: flex;
+	gap: 20px;
+	align-items: center;
+}
+
+.nav-links a {
+	text-decoration: none;
+	color: #486581;
+	font-weight: 600;
+	font-size: 15px;
+	padding: 8px 14px;
+	border-radius: 8px;
+}
+
+.nav-links a:hover, .nav-links a.active {
+	background: #eff6ff;
+	color: #2563eb;
+}
+
+/* Blue Button Design */
+.btn-primary {
+	background: #2563eb;
+	color: #ffffff !important;
+	border: none;
+	padding: 10px 20px;
+	border-radius: 8px;
+	font-size: 14px;
+	font-weight: 600;
+	cursor: pointer;
+	text-decoration: none;
+	display: inline-block;
+}
+
+.btn-primary:hover {
+	background: #1d4ed8 !important;
+}
+
+/* Light Blue Outline Button */
+.btn-outline {
+	background: #eff6ff;
+	color: #2563eb;
+	border: 1px solid #bfdbfe;
+	padding: 9px 18px;
+	border-radius: 8px;
+	font-size: 14px;
+	font-weight: 600;
+	cursor: pointer;
+	text-decoration: none;
+	display: inline-block;
+}
+
+/* Page ke beech ka main box */
+.container {
+	max-width: 1100px;
+	margin: 35px auto;
+	padding: 0 20px 50px 20px;
+}
+
+/* White Card Design */
+.card {
+	background: #ffffff;
+	border-radius: 14px;
+	padding: 30px;
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+	border: 1px solid #e2e8f0;
+	margin-bottom: 28px;
+}
+
+.section-title {
+	font-size: 22px;
+	font-weight: 700;
+	color: #102a43;
+	border-left: 5px solid #2563eb;
+	padding-left: 12px;
+	margin-bottom: 20px;
+}
+
+/* 3 Cards ko ek line mein rakhne ke liye Grid */
+.grid-3 {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+	gap: 24px;
+}
+
+/* Screenshot dikhane ka box */
+.ss-frame {
+	width: 100%;
+	height: 200px;
+	background: #f8fafc;
+	border: 2px dashed #cbd5e1;
+	border-radius: 10px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	overflow: hidden;
+	margin-bottom: 16px;
+}
+
+.ss-frame img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+/* Skills ke chote tags */
+.tag-list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 12px 0;
+}
+
+.tag {
+	background: #eef2ff;
+	color: #4338ca;
+	padding: 4px 12px;
+	border-radius: 16px;
+	font-size: 12px;
+	font-weight: 600;
+}

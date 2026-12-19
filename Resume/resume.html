@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1.0"
+		/>
+		<title>My Resume</title>
+		<link rel="stylesheet" href="style.css" />
+		<style>
+			.resume-sheet {
+				max-width: 850px;
+				margin: 30px auto;
+				background: #ffffff;
+				padding: 45px;
+				border-radius: 12px;
+				box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+				border-top: 8px solid #2563eb;
+			}
+			.r-header {
+				display: flex;
+				justify-content: space-between;
+				border-bottom: 2px solid #e2e8f0;
+				padding-bottom: 20px;
+				margin-bottom: 24px;
+				flex-wrap: wrap;
+				gap: 15px;
+			}
+			.r-header h1 {
+				font-size: 30px;
+				color: #0f172a;
+			}
+			.r-header p {
+				color: #2563eb;
+				font-weight: 600;
+				font-size: 16px;
+			}
+			.r-contact {
+				text-align: right;
+				font-size: 14px;
+				color: #475569;
+			}
+			.r-section {
+				margin-bottom: 24px;
+			}
+			.r-section h3 {
+				font-size: 17px;
+				text-transform: uppercase;
+				color: #2563eb;
+				border-bottom: 1px solid #e2e8f0;
+				padding-bottom: 6px;
+				margin-bottom: 12px;
+			}
+			.r-item {
+				margin-bottom: 14px;
+			}
+			.r-item h4 {
+				font-size: 16px;
+				color: #0f172a;
+			}
+			.r-item p {
+				font-size: 14px;
+				color: #334e68;
+				margin-top: 3px;
+			}
+
+			/* Jab Print button dabayenge toh upar ka navbar hide ho jayega */
+			@media print {
+				.navbar {
+					display: none;
+				}
+				body {
+					background: #ffffff;
+				}
+				.resume-sheet {
+					box-shadow: none;
+					margin: 0;
+					padding: 20px;
+					width: 100%;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<nav class="navbar">
+			<a href="index.html" class="brand">DevPortfolio</a>
+			<div class="nav-links">
+				<a href="index.html">Landing Page</a>
+				<a href="dashboard.html">Projects Dashboard</a>
+				<a href="project-details.html"
+					>Screenshots &amp; Files</a
+				>
+				<!-- window.print() se page ko PDF me save ya print kar sakte hain -->
+				<button class="btn-primary" onclick="window.print()">
+					Print / Save PDF
+				</button>
+			</div>
+		</nav>
+
+		<div class="resume-sheet">
+			<div class="r-header">
+				<div>
+					<h1>Gargi Vishwakarma</h1>
+					<p>Frontend Web Developer</p>
+				</div>
+				<div class="r-contact">
+					<div>Email: gargivishwakarma1109@gmail.com</div>
+					<div>Phone: +91 7440212904</div>
+					<div>City: Raipur, Chhattisgarh</div>
+				</div>
+			</div>
+
+			<div class="r-section">
+				<h3>Career Objective</h3>
+				<p style="font-size: 14px; color: #334e68">
+					Motivated Computer Science student skilled in
+					HTML, CSS, and JavaScript. Looking for an
+					opportunity to build clean, user-friendly web
+					applications and grow as a web developer.
+				</p>
+			</div>
+
+			<div class="r-section">
+				<h3>Technical Skills</h3>
+				<div class="tag-list">
+					<span class="tag">HTML</span>
+					<span class="tag">CSS</span>
+					<span class="tag">JavaScript</span>
+					<span class="tag">DOM Manipulation</span>
+					<span class="tag">LocalStorage</span>
+				</div>
+			</div>
+
+			<div class="r-section">
+				<h3>Projects</h3>
+				<div class="r-item">
+					<h4>
+						1. InternHub Portal (HTML, CSS, JavaScript,
+						LocalStorage)
+					</h4>
+					<p>
+						Created a multi-page internship portal with
+						Registration, Login, Search filter, View
+						Details page, Application Form, and Admin
+						Applicants Dashboard.
+					</p>
+				</div>
+				<div class="r-item">
+					<h4>
+						2. Digital Marksheet Generator (HTML, CSS,
+						JavaScript)
+					</h4>
+					<p>
+						Built a student result generator that
+						calculates total marks, percentage, grade,
+						and pass/fail status automatically.
+					</p>
+				</div>
+				<div class="r-item">
+					<h4>
+						3. Standard Web Calculator (HTML, CSS,
+						JavaScript)
+					</h4>
+					<p>
+						Developed an interactive arithmetic
+						calculator for basic math calculations with
+						clean button styling.
+					</p>
+				</div>
+			</div>
+
+			<div class="r-section">
+				<h3>Education</h3>
+				<div class="r-item">
+					<h4>MSc (cs)</h4>
+					<p>[Disha College] | [2025]</p>
+				</div>
+				<div class="r-item">
+					<h4>Class XII (Higher Secondary)</h4>
+					<p>[Hasdeo Public School] | [2020]</p>
+				</div>
+			</div>
+		</div>
+	</body>
+</html>
